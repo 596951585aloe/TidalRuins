@@ -1,0 +1,74 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 03_Optical_Base
+  m_Shader: {fileID: 4800000, guid: c69e1c1f75be6c547b233cb5308bd5bb, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords:
+  - _STYLE_OPTICAL
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Detail:
+        m_Texture: {fileID: 2800000, guid: a01ee54e8d5b31543a12005e6ce93a78, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    - _ValveSector:
+        m_Texture: {fileID: 2800000, guid: 25aec753196332a4ea96b5363d020b88, type: 2}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _CenterOpacity: 0.18
+    - _ColorGradient: 1.17
+    - _Contrast: 1.14
+    - _CoreRadius: 0.36
+    - _EdgeSoftness: 0.6
+    - _EmissionIntensity: 0.37
+    - _FresnelIntensity: 1.09
+    - _FresnelPower: 2.85
+    - _GrainBrightness: 1
+    - _InnerGlow: 0.27
+    - _IridescenceIntensity: 0.94
+    - _LocalSize: 0.0074619567
+    - _NoiseScale: 1.3
+    - _Opacity: 0.78
+    - _OpticalDepth: 1.16
+    - _Plane: 0
+    - _PoreDensity: 30
+    - _PoreSize: 0.36
+    - _PulseAmount: 0.032
+    - _PulseSpeed: 0.14
+    - _RadialDensity: 16
+    - _RidgeLight: 1
+    - _ShellPattern: 1
+    - _ShellVariation: 0.52
+    - _Stagger: 1
+    - _Style: 2
+    - _TextureIntensity: 0.93
+    - _TextureScale: 1
+    - _ValveTaper: 0
+    - _ValveWidth: 1
+    m_Colors:
+    - _AccentColor: {r: 0.22352941, g: 0.49803922, b: 0.85882354, a: 1}
+    - _BaseColor: {r: 0.08627451, g: 0.74509805, b: 0.69411767, a: 1}
+    - _EmissionColor: {r: 0.019382361, g: 0.701102, b: 0.5028866, a: 1}
+    - _FresnelColor: {r: 0.6039216, g: 1, b: 0.9411765, a: 1}
+    - _LocalCenter: {r: -0.0000002812012, g: 0.0007432039, b: -0.00011071435, a: 0}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

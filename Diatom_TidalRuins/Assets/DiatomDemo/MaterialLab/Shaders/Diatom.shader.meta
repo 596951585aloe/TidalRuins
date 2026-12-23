@@ -1,0 +1,10 @@
+fileFormatVersion: 2
+guid: c69e1c1f75be6c547b233cb5308bd5bb
+ShaderImporter:
+  externalObjects: {}
+  defaultTextures: []
+  nonModifiableTextures:
+  - _ValveSector: {fileID: 2800000, guid: 25aec753196332a4ea96b5363d020b88, type: 2}
+  userData: 
+  assetBundleName: 
+  assetBundleVariant: 

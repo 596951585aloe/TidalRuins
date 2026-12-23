@@ -1,0 +1,47 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: c354c687154a9f94f99234c86beba196, type: 3}
+  m_Name: M01 Flock Profile
+  m_EditorClassIdentifier: Assembly-CSharp::DiatomDemo.M01.FlockProfile
+  wander:
+    enabled: 1
+    weight: 0.95
+    radius: 0.25
+  separation:
+    enabled: 1
+    weight: 2.15
+    radius: 0.17
+  alignment:
+    enabled: 1
+    weight: 0.9
+    radius: 0.34
+  cohesion:
+    enabled: 1
+    weight: 0.52
+    radius: 0.38
+  obstacleAvoidance:
+    enabled: 1
+    weight: 2.7
+    radius: 0.33
+  boundary:
+    enabled: 1
+    weight: 2.5
+    radius: 0.28
+  cruiseSpeed: 0.4
+  minimumSpeed: 0.12
+  maximumSpeed: 0.75
+  maximumAcceleration: 2.8
+  turnDegreesPerSecond: 180
+  speedRecovery: 2.2
+  wanderFrequency: 1.15
+  swayFrequency: 2.9
+  swayAmount: 0.12

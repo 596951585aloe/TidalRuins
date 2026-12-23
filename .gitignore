@@ -1,0 +1,4 @@
+# Local backups and large verification archives are not part of the source repository.
+/Diatom_TidalRuins/ManualLayoutBackups/
+/Diatom_TidalRuins/TideGrassBackup/
+*.symbols.zip

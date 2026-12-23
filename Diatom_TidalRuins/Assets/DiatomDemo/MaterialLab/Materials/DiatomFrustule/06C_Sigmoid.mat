@@ -1,0 +1,58 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!21 &2100000
+Material:
+  serializedVersion: 8
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_Name: 06C_Sigmoid
+  m_Shader: {fileID: 4800000, guid: c85f946a77546904b80881ec48d2aa36, type: 3}
+  m_Parent: {fileID: 0}
+  m_ModifiedSerializedProperties: 0
+  m_ValidKeywords: []
+  m_InvalidKeywords: []
+  m_LightmapFlags: 4
+  m_EnableInstancingVariants: 1
+  m_DoubleSidedGI: 0
+  m_CustomRenderQueue: -1
+  stringTagMap: {}
+  disabledShaderPasses: []
+  m_LockedProperties: 
+  m_SavedProperties:
+    serializedVersion: 3
+    m_TexEnvs:
+    - _Structure:
+        m_Texture: {fileID: 2800000, guid: 11feba004712ddc4199a778e8fdb7fab, type: 3}
+        m_Scale: {x: 1, y: 1}
+        m_Offset: {x: 0, y: 0}
+    m_Ints: []
+    m_Floats:
+    - _AngleShift: 0.52
+    - _Aspect: 0.47
+    - _CenterOpacity: 0.16
+    - _ColorDrift: 0.08
+    - _Density: 0.65
+    - _EmissionIntensity: 0.31
+    - _FresnelIntensity: 0.94
+    - _FresnelPower: 2.5
+    - _LocalSize: 0.0074619567
+    - _NodeStrength: 0.94
+    - _Opacity: 0.84
+    - _Plane: 0
+    - _PoreStrength: 0.95
+    - _PulseAmount: 0.08
+    - _PulseSpeed: 0.127
+    - _StriaStrength: 0.76
+    m_Colors:
+    - _AngleColor: {r: 0.1608137, g: 0.40859804, b: 0.75883335, a: 1}
+    - _BaseColor: {r: 0.047450975, g: 0.58686274, b: 0.61458826, a: 1}
+    - _EmissionColor: {r: 0.00699541, g: 0.7304609, b: 0.3967553, a: 1}
+    - _FresnelColor: {r: 0.517647, g: 0.98431367, b: 0.9098039, a: 1}
+    - _LocalCenter: {r: -0.0000002812012, g: 0.0007432039, b: -0.00011071435, a: 0}
+    - _NodeColor: {r: 0.72988236, g: 0.99121565, b: 0.9494902, a: 1}
+    - _PoreColor: {r: 0.39843133, g: 0.7998431, b: 0.832, a: 1}
+    - _StriaColor: {r: 0.33137253, g: 0.84721565, b: 0.7935687, a: 1}
+  m_BuildTextureStacks: []
+  m_AllowLocking: 1

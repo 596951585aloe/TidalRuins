@@ -1,0 +1,156 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!1001 &818724321919006467
+PrefabInstance:
+  m_ObjectHideFlags: 0
+  serializedVersion: 2
+  m_Modification:
+    serializedVersion: 3
+    m_TransformParent: {fileID: 0}
+    m_Modifications:
+    - target: {fileID: 2956694672149068436, guid: 99cb4bc4fc4dd95459fc226e75ed7285, type: 3}
+      propertyPath: m_Name
+      value: Attachment Flock
+      objectReference: {fileID: 0}
+    - target: {fileID: 3974432684863421725, guid: 99cb4bc4fc4dd95459fc226e75ed7285, type: 3}
+      propertyPath: presentation
+      value: 
+      objectReference: {fileID: 8046817151884991611}
+    - target: {fileID: 3974432684863421725, guid: 99cb4bc4fc4dd95459fc226e75ed7285, type: 3}
+      propertyPath: organismPrefab
+      value: 
+      objectReference: {fileID: 5570289136667305813, guid: b77963c4fbf364547b3f75f8bbfcf777, type: 3}
+    - target: {fileID: 5521649421259541589, guid: 99cb4bc4fc4dd95459fc226e75ed7285, type: 3}
+      propertyPath: poseConstraint
+      value: 
+      objectReference: {fileID: 7380066652587639556}
+    - target: {fileID: 5521649421259541589, guid: 99cb4bc4fc4dd95459fc226e75ed7285, type: 3}
+      propertyPath: steeringSource
+      value: 
+      objectReference: {fileID: 4923329769381981370}
+    - target: {fileID: 7310593504326176168, guid: 99cb4bc4fc4dd95459fc226e75ed7285, type: 3}
+      propertyPath: m_LocalPosition.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7310593504326176168, guid: 99cb4bc4fc4dd95459fc226e75ed7285, type: 3}
+      propertyPath: m_LocalPosition.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7310593504326176168, guid: 99cb4bc4fc4dd95459fc226e75ed7285, type: 3}
+      propertyPath: m_LocalPosition.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7310593504326176168, guid: 99cb4bc4fc4dd95459fc226e75ed7285, type: 3}
+      propertyPath: m_LocalRotation.w
+      value: 1
+      objectReference: {fileID: 0}
+    - target: {fileID: 7310593504326176168, guid: 99cb4bc4fc4dd95459fc226e75ed7285, type: 3}
+      propertyPath: m_LocalRotation.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7310593504326176168, guid: 99cb4bc4fc4dd95459fc226e75ed7285, type: 3}
+      propertyPath: m_LocalRotation.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7310593504326176168, guid: 99cb4bc4fc4dd95459fc226e75ed7285, type: 3}
+      propertyPath: m_LocalRotation.z
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7310593504326176168, guid: 99cb4bc4fc4dd95459fc226e75ed7285, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.x
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7310593504326176168, guid: 99cb4bc4fc4dd95459fc226e75ed7285, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.y
+      value: 0
+      objectReference: {fileID: 0}
+    - target: {fileID: 7310593504326176168, guid: 99cb4bc4fc4dd95459fc226e75ed7285, type: 3}
+      propertyPath: m_LocalEulerAnglesHint.z
+      value: 0
+      objectReference: {fileID: 0}
+    m_RemovedComponents: []
+    m_RemovedGameObjects: []
+    m_AddedGameObjects: []
+    m_AddedComponents:
+    - targetCorrespondingSourceObject: {fileID: 2956694672149068436, guid: 99cb4bc4fc4dd95459fc226e75ed7285, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 7380066652587639556}
+    - targetCorrespondingSourceObject: {fileID: 2956694672149068436, guid: 99cb4bc4fc4dd95459fc226e75ed7285, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 1033634068490106291}
+    - targetCorrespondingSourceObject: {fileID: 2956694672149068436, guid: 99cb4bc4fc4dd95459fc226e75ed7285, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 4923329769381981370}
+    - targetCorrespondingSourceObject: {fileID: 2956694672149068436, guid: 99cb4bc4fc4dd95459fc226e75ed7285, type: 3}
+      insertIndex: -1
+      addedObject: {fileID: 8046817151884991611}
+  m_SourcePrefab: {fileID: 100100000, guid: 99cb4bc4fc4dd95459fc226e75ed7285, type: 3}
+--- !u!1 &2473878404576333207 stripped
+GameObject:
+  m_CorrespondingSourceObject: {fileID: 2956694672149068436, guid: 99cb4bc4fc4dd95459fc226e75ed7285, type: 3}
+  m_PrefabInstance: {fileID: 818724321919006467}
+  m_PrefabAsset: {fileID: 0}
+--- !u!114 &7380066652587639556
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2473878404576333207}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f0a9a68d993019646871701e47e4bbc3, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DiatomDemo.M03.SurfaceAttachment
+  organismAffinity: 1
+  organismRetention: 1
+  probeInterval: 0.17
+  reattachmentCooldown: 1.6
+  releaseSpeed: 0.46
+  releaseClearance: 0.045
+  disturbanceSource: {fileID: 1033634068490106291}
+--- !u!114 &1033634068490106291
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2473878404576333207}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: f5e184eccb4220b419d871af228cfaa5, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DiatomDemo.M03.M02AttachmentDisturbance
+  response: 1
+--- !u!114 &4923329769381981370
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2473878404576333207}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 15ce2ac09203bb44aad8786c43c60ea9, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DiatomDemo.M02.FieldFlockAdapter
+  influence: 0.95
+--- !u!114 &8046817151884991611
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 2473878404576333207}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 7297256002ae23a49905500c72835b74, type: 3}
+  m_Name: 
+  m_EditorClassIdentifier: Assembly-CSharp::DiatomDemo.M03.AttachmentGroupView
+  attachment: {fileID: 7380066652587639556}
+  freeColor: {r: 0.25, g: 0.91, b: 0.89, a: 1}
+  attachedColor: {r: 1, g: 0.73, b: 0.29, a: 1}
+  detachedColor: {r: 1, g: 0.3, b: 0.38, a: 1}
+  turnSharpness: 12
+  swayDegrees: 11
+  swaySpeed: 2.5
